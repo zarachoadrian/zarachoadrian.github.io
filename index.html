@@ -157,6 +157,7 @@ section { padding-block: 56px; border-top: 1px solid var(--line); }
 /* Proyectos */
 .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 @media (max-width: 760px) { .cards { grid-template-columns: minmax(0, 1fr); } }
+.cards.one { grid-template-columns: minmax(0, 1fr); }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 22px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .card .stat { font-family: var(--f-display); font-weight: 700; font-size: 2rem; line-height: 1; letter-spacing: -0.02em; color: var(--accent); font-variant-numeric: tabular-nums; }
 .card .stat small { display: block; font-family: var(--f-body); font-weight: 500; font-size: 13px; letter-spacing: 0; color: var(--muted); margin-top: 6px; }
@@ -223,7 +224,8 @@ footer { padding-block: 64px 40px; background: #14684F; color: #fff; border-top:
     <nav aria-label="Secciones">
       <a href="#dashboards">Dashboards</a>
       <a href="#experiencia">Experiencia</a>
-      <a href="#proyectos">Proyectos</a>
+      <a href="#logros">Logros</a>
+      <a href="#proyectos">Proyecto propio</a>
       
       <a href="#formacion">Formación</a>
     </nav>
@@ -364,9 +366,9 @@ footer { padding-block: 64px 40px; background: #14684F; color: #fff; border-top:
     </div>
   </section>
 
-  <section id="proyectos">
+  <section id="logros">
     <div class="wrap sec">
-      <h2>Proyectos</h2>
+      <h2>Logros destacados</h2>
       <div class="cards">
         <article class="card">
           <div class="stat">~15.000<small>pacientes únicos sistematizados</small></div>
@@ -380,6 +382,14 @@ footer { padding-block: 64px 40px; background: #14684F; color: #fff; border-top:
           <p>Modelé la base que el equipo no tenía y conecté dashboards en Tableau para que las presentaciones se actualizaran sin trabajo manual.</p>
           <span class="where">BrainNetwork · 2025 a 2026</span>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyectos">
+    <div class="wrap sec">
+      <h2>Proyecto propio</h2>
+      <div class="cards one">
         <article class="card">
           <div class="stat">SQL + Python<small>mismos resultados en ambos</small></div>
           <h3>Mercado de trabajo e ingresos con la EPH</h3>
